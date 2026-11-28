@@ -1,0 +1,2 @@
+**Thinkpad x220i**
+
